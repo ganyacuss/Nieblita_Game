@@ -1,0 +1,30 @@
+body { 
+  background: #1a001f; 
+  display: flex; 
+  flex-direction: column; 
+  align-items: center; 
+  font-family: 'Segoe UI', sans-serif; 
+  padding: 2vh; 
+  color: #bb33ff;
+}
+h1 { 
+  font-size: 5vw; 
+  color: #cc66ff; 
+  margin-bottom: 2vh; 
+  text-shadow: 0 0 10px #cc33ff, 0 0 20px #9900ff;
+}
+.stats { display:flex; gap:2vw; margin-bottom:2vh; }
+.statBox { background:#2a0033; padding:1vh 2vw; border-radius:12px; box-shadow:0 0 15px #9900ff; font-size:2.5vw; }
+#game { display: grid; grid-template-columns: repeat(4, minmax(12vw, 90px)); grid-gap: 1.5vw; margin-bottom: 2vh; justify-content: center;}
+#specialRow { display: flex; gap: 1.5vw; margin-bottom: 2vh; justify-content: center;}
+.tile { width: min(15vw,90px); height: min(15vw,90px); background: #fff; display: flex; justify-content: center; align-items: center; font-size: 5vw; cursor: pointer; border-radius: 15px; box-shadow: 0 0 15px #bb33ff; transition: transform 0.2s, opacity 0.3s; position: relative; flex-direction: column;}
+.tile.hidden { opacity: 0; pointer-events: none; }
+.tile:hover { transform: scale(1.1);}
+#controls { display:flex; gap:2vw; flex-wrap: wrap; justify-content:center; margin-top:2vh;}
+button { background:#9900ff; color:#fff; padding:1vh 2vw; border:none; border-radius:10px; cursor:pointer; font-size:2vw; box-shadow:0 0 10px #bb33ff;}
+button:hover { background:#bb33ff; }
+.coinAnim { position:absolute; top:0; left:50%; transform:translateX(-50%); color:gold; font-weight:bold; animation: coinRise 1s forwards;}
+@keyframes coinRise { 0% { opacity:1; transform:translate(-50%,0);} 100% { opacity:0; transform:translate(-50%,-50px);}}
+#celebration { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); font-size:6vw; color:#cc66ff; font-weight:bold; display:none; animation: fadeInOut 2s forwards; text-shadow:0 0 15px #ff66ff;}
+@keyframes fadeInOut { 0%{opacity:0;} 20%{opacity:1;} 80%{opacity:1;} 100%{opacity:0;} }
+#message { font-size:2.5vw; margin-top:1vh; }
